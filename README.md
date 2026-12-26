@@ -66,8 +66,8 @@
 
 Voyage was built as a collaborative group engineering project with clear separation of concerns across real-time backend systems, cloud pipelines, and interactive client architecture.
 
-### Backend Systems & Cloud Architecture (Owned by Shubham Kumar)
-**Shubham Kumar ([@Shubhamkr585](https://github.com/Shubhamkr585)) — Lead Backend & Systems Architect**
+### Backend Systems & Cloud Architecture (Owned by Aakarsh-674)
+**Aakarsh-674 ([@Aakarsh-674](https://github.com/Aakarsh-674)) — Lead Backend & Systems Architect**
 
 - **⚡ Real-Time Synchronization Engine & Caching Layer (`server/socket.js`)**:
   - Architected room-scoped bidirectional event routing with **Socket.io** (live itinerary changes, member locations, trip chat, broadcast notifications).
@@ -102,8 +102,8 @@ Follow these instructions to set up the project locally.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Shubhamkr585/Trip-planner.git
-cd Trip-planner
+git clone https://github.com/Aakarsh-674/voyage.git
+cd voyage
 ```
 
 ### 2. Install Dependencies
