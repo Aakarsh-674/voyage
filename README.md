@@ -7,7 +7,8 @@
   [![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
   [![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101)](https://socket.io/)
   [![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-  [![GitHub](https://img.shields.io/badge/GitHub-Shubhamkr585%2FTrip--planner-181717?style=flat&logo=github)](https://github.com/Shubhamkr585/Trip-planner)
+  [![GitHub](https://shields.io)](https://github.com/Aakarsh-674/voyage)
+
 
   <h3>
     <a href="https://trip-planner-psi-jade.vercel.app/" target="_blank">Live Demo</a>
