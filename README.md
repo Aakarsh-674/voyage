@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🌍 Voyage</h1>
+  <h1>🌍 Aakarsh-674</h1>
   <p><strong>A collaborative, real-time trip planning platform with voice chat, AI suggestions, and seamless itinerary tracking.</strong></p>
 
   [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
@@ -7,7 +7,7 @@
   [![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
   [![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101)](https://socket.io/)
   [![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-  [![GitHub](https://shields.io)](https://github.com/Aakarsh-674/voyage)
+  [![GitHub Profile](https://img.shields.io/badge/GitHub-Aakarsh--674-181717?style=flat&logo=github&logoColor=white)](https://github.com/Aakarsh-674)
 
 
   <h3>
@@ -15,7 +15,7 @@
     <span> | </span>
     <a href="https://trip-planner-oyp4.onrender.com" target="_blank">Backend API</a>
     <span> | </span>
-    <a href="https://github.com/Shubhamkr585/Trip-planner" target="_blank">GitHub Repository</a>
+    <a href="https://github.com/Aakarsh-674/voyage" target="_blank">GitHub Repository</a>
   </h3>
 </div>
 
